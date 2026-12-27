@@ -1,0 +1,2 @@
+## Feature development workflow
+Translate requirements into acceptance criteria. Inspect existing extension points. Design the smallest coherent implementation. Handle validation, errors, permissions and edge cases. Add tests and update relevant docs.

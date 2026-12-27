@@ -1,0 +1,7 @@
+{
+  "name": "codemind-example-backend",
+  "private": true,
+  "dependencies": {
+    "express": "^4.0.0"
+  }
+}

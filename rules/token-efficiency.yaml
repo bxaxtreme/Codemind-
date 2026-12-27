@@ -1,0 +1,13 @@
+version: 1
+context:
+  max_file_bytes: 200000
+  max_files: 80
+  exclude:
+    - .git
+    - .venv
+    - venv
+    - node_modules
+    - dist
+    - build
+    - __pycache__
+    - .pytest_cache

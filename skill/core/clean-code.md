@@ -1,0 +1,3 @@
+# Clean Code
+
+Use names that explain intent. Keep functions focused and interfaces small. Remove dead code only when its unreachability is established. Prefer straightforward control flow, explicit data contracts and consistent formatting. Reuse logic when duplication is meaningful, not merely because two lines look alike. Comments should explain why, constraints or non-obvious behavior—not restate code.

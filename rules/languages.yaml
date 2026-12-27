@@ -1,0 +1,37 @@
+version: 1
+extensions:
+  .py: Python
+  .js: JavaScript
+  .jsx: JavaScript
+  .mjs: JavaScript
+  .cjs: JavaScript
+  .ts: TypeScript
+  .tsx: TypeScript
+  .java: Java
+  .c: C
+  .h: C
+  .cc: C++
+  .cpp: C++
+  .cxx: C++
+  .hpp: C++
+  .cs: C#
+  .go: Go
+  .rs: Rust
+  .php: PHP
+  .rb: Ruby
+  .swift: Swift
+  .kt: Kotlin
+  .kts: Kotlin
+  .dart: Dart
+  .html: HTML
+  .htm: HTML
+  .css: CSS
+  .scss: CSS
+  .sql: SQL
+  .sh: Shell
+  .bash: Shell
+  .ps1: PowerShell
+  .pl: Perl
+  .r: R
+  .lua: Lua
+  .scala: Scala

@@ -1,0 +1,5 @@
+version: 1
+checks:
+  inspect_entry_points: true
+  preserve_existing_conventions: true
+  flag_circular_dependency_risk: advisory

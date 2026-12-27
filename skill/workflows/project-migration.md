@@ -1,0 +1,2 @@
+## Migration workflow
+Inventory current versions, dependencies, public interfaces and deployment constraints. Read official migration notes when available. Plan compatibility and rollback. Migrate incrementally, test each boundary and document breaking changes.

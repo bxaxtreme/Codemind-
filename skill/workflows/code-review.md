@@ -1,0 +1,2 @@
+## Code review workflow
+Prioritize correctness, security, regressions and maintainability. Report actionable findings with file/line context and impact. Separate confirmed defects from questions and suggestions. Do not rewrite code unless asked.

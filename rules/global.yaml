@@ -1,0 +1,7 @@
+version: 1
+principles:
+  - correctness_over_line_count
+  - preserve_existing_behavior
+  - inspect_before_editing
+  - read_only_analysis_by_default
+  - no_secret_disclosure

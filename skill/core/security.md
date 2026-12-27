@@ -1,0 +1,3 @@
+# Security
+
+Treat external input as untrusted. Protect credentials and personal data. Use parameterized database queries, safe serialization, least privilege and secure defaults. Validate authorization server-side. Avoid unsafe deserialization, injection, path traversal and command construction. Do not log secrets. Do not weaken TLS, authentication or validation to make tests pass. Review dependency and deployment risks.

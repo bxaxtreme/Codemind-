@@ -1,0 +1,2 @@
+## Optimization workflow
+Measure or identify a credible bottleneck. Establish a baseline. Compare alternatives for correctness, performance, memory and maintainability. Benchmark under comparable conditions. Keep the change only when evidence supports it.

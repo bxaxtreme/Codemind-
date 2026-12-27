@@ -1,0 +1,2 @@
+## New project workflow
+Clarify requirements and constraints. Choose the simplest suitable stack. Define boundaries and data flow before implementation. Create only necessary files. Add configuration, tests, security controls and concise setup docs. Validate the fresh project from a clean environment where practical.

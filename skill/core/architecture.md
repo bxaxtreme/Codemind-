@@ -1,0 +1,3 @@
+# Architecture
+
+Inspect before changing. Identify boundaries, entry points, dependency direction, data flow and public interfaces. Keep modules cohesive and dependencies explicit. Prefer the repository's established architecture; introduce a new pattern only when it solves a demonstrated problem. Avoid circular dependencies, hidden global state and needless layers. Document meaningful architectural decisions.

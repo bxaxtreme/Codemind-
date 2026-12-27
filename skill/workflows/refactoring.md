@@ -1,0 +1,2 @@
+## Refactoring workflow
+Define behavior that must remain unchanged. Identify concrete complexity or duplication. Refactor in small steps, preserving interfaces. Use tests before and after. Avoid mixing unrelated feature changes.

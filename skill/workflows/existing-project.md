@@ -1,0 +1,2 @@
+## Existing project workflow
+Map manifests, entry points, tests and conventions. Trace the requested change through existing modules. Reuse established utilities. Avoid broad restructuring. Modify only relevant files and run focused regression checks.

@@ -1,0 +1,2 @@
+## Bug-fixing workflow
+Reproduce the issue where possible. Capture exact error and environment. Trace the failure to evidence-backed root cause. Make a minimal fix and add a regression test. Run focused and nearby tests; report anything not verified.

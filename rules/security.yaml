@@ -1,0 +1,6 @@
+version: 1
+policy:
+  skip_secret_like_files: true
+  skip_environment_files: true
+  source_uploads: false
+  execute_project_commands: false
